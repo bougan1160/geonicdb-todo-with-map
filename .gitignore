@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.local
+.DS_Store
+.import.ckpt
+docs/superpowers/
+seed/failed.ndjson
+seed/errors.log
+.playwright-mcp/
+.superpowers/

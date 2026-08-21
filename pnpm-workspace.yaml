@@ -1,0 +1,6 @@
+minimumReleaseAgeExclude:
+  - '@vitejs/plugin-react@6.1.0'
+
+peerDependencyRules:
+  allowedVersions:
+    '@geolonia/embed': '5'

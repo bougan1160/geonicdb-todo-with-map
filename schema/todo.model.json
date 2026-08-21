@@ -1,0 +1,12 @@
+{
+  "type": "Todo",
+  "domain": "productivity",
+  "description": "位置情報付き TODO",
+  "propertyDetails": {
+    "title":    { "ngsiType": "Property",    "valueType": "string",   "example": "郵便局で書類を出す" },
+    "done":     { "ngsiType": "Property",    "valueType": "boolean",  "example": false },
+    "addedAt":  { "ngsiType": "Property",    "valueType": "datetime", "example": "2026-08-20T11:45:00.000Z" },
+    "dueDate":  { "ngsiType": "Property",    "valueType": "string",   "example": "2026-08-25" },
+    "location": { "ngsiType": "GeoProperty", "valueType": "geojson",  "example": { "type": "Point", "coordinates": [139.6503, 35.6762] } }
+  }
+}
